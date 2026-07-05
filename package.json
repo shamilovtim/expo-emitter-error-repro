@@ -1,0 +1,20 @@
+{
+  "name": "expo-emitter-swift62-repro",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "packageManager": "pnpm@11.7.0",
+  "scripts": {
+    "pod-install": "cd ios && pod install",
+    "build:expo-modules-core": "xcodebuild -workspace ios/ExpoEmitterSwift62Repro.xcworkspace -scheme ExpoModulesCore -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' build",
+    "build:ios": "xcodebuild -workspace ios/ExpoEmitterSwift62Repro.xcworkspace -scheme ExpoEmitterSwift62Repro -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' build"
+  },
+  "dependencies": {
+    "expo": "57.0.2",
+    "react": "19.2.3",
+    "react-native": "0.86.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.7"
+  }
+}
